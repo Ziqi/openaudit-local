@@ -36,3 +36,5 @@ python3 -m openaudit_local.cli audit path/to/manuscript.tex --md-out report.md -
 
 - **License**: MIT License (`SPDX-License-Identifier: MIT`)
 - **Author**: Ziqi Xiao (ORCID: [`0009-0009-8338-0363`](https://orcid.org/0009-0009-8338-0363), `xiaoziqi@gmail.com`)
+
+- **Paper 2 Preprint (CERN Zenodo DOI)**: [`10.5281/zenodo.25324274`](https://doi.org/10.5281/zenodo.25324274)

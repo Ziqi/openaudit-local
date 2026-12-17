@@ -12,7 +12,7 @@
 
 - `openaudit_local/cli.py`: `openaudit-local` terminal entrypoint (`doctor`, `audit`, `repro-bench`, `self-test`).
 - `openaudit_local/mlx_bridge_cli.py` & `openaudit_slot_contracts.py`: Path-free Apple Silicon MLX inference bridge (`--probe`, `--route-only`, single-item, and warm single-load JSONL batch) discovering weights via `OPENAUDIT_*` environment variables, `~/.cache/openaudit-local/`, or local Hugging Face Hub cache.
-- `model_cards/` & `hf_configs/`: Hugging Face Model Cards and path-free `adapter_config.json` manifests for `lora-openaudit-slot-v6` (`SHA-256: 84e97630...`) and `lora-openaudit-table-v1` (`SHA-256: b702fee8...`).
+- `model_cards/` & `hf_configs/`: Hugging Face Model Cards and path-free `adapter_config.json` manifests for [`sinoziqi/lora-openaudit-slot-v6`](https://huggingface.co/sinoziqi/lora-openaudit-slot-v6) (`SHA-256: 84e97630...`) and [`sinoziqi/lora-openaudit-table-v1`](https://huggingface.co/sinoziqi/lora-openaudit-table-v1) (`SHA-256: b702fee8...`).
 - `benchmarks/public_repro_30.jsonl`: **30-item Public Reproducibility & Calibration Suite (`PUBLIC-REPRO-30`)** spanning all 11 tracks (`max_10gram = 0.0` disjoint from the sealed 120-item `STAREXAM-PAPER2-120` blind evaluation vault, kept confidential to prevent web-crawler LLM benchmark contamination).
 
 ## Quickstart

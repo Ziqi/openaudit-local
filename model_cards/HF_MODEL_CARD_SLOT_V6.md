@@ -27,7 +27,7 @@ tags:
 `lora-openaudit-slot-v6` is a lightweight (`74,393,164` bytes, ~71 MB) MLX `rsLoRA` front-end extraction adapter for `Gemma-4-26B-A4B-it-4bit`. It performs **strictly neutral, verbatim structured JSON extraction** of reported statistics, sample sizes, tables, and experimental-design metadata from English-language scientific text, Markdown, and LaTeX tables.
 
 - **No Verdict Authority**: This adapter never computes test statistics, never modifies inconsistent numbers, and never emits subjective intent or normative judgments.
-- **Deterministic Downstream Proof**: Every extracted JSON object is verified by the pure-Python standard-library, 50-digit arbitrary-precision symbolic verification kernel [`truthlens-openaudit`](https://github.com/sinoziqi/truthlens-openaudit) (`GRIM`, `GRIMMER`, `stat-verify`, `clinical-verify`, `ai-bench`, `sem-verify`, `ancova-df-check`, `contingency-2x2-verify`).
+- **Deterministic Downstream Proof**: Every extracted JSON object is verified by the pure-Python standard-library, 50-digit arbitrary-precision symbolic verification kernel [`truthlens-openaudit`](https://github.com/Ziqi/truthlens-openaudit) (`GRIM`, `GRIMMER`, `stat-verify`, `clinical-verify`, `ai-bench`, `sem-verify`, `ancova-df-check`, `contingency-2x2-verify`).
 
 ---
 
@@ -44,7 +44,7 @@ tags:
 | **Target Modules** | All 30 dense transformer layers (`205` LoRA linear modules / `410` tensors: `self_attn.{q,k,v,o}_proj`, `mlp.{gate,up,down}_proj`) |
 | **Trainable Parameters** | `18.586M / 25,233.053M` (`0.074%`) |
 | **Training Convergence** | `224` micro-batch iterations (`grad_accum = 4`, `lr = 2.0e-5`, `max_seq_length = 2304`, `mask_prompt = true`); `val_loss: 1.330 -> 0.004` |
-| **Companion Specialist** | Pairs with [`lora-openaudit-table-v1`](./HF_MODEL_CARD_TABLE_V1.md) via `openaudit-local` Bridge `v1.5.3` |
+| **Companion Specialist** | Pairs with [`lora-openaudit-table-v1`](https://huggingface.co/sinoziqi/lora-openaudit-table-v1) via `openaudit-local` Bridge `v1.5.3` |
 
 ---
 

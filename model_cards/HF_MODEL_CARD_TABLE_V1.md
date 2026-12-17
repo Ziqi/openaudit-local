@@ -28,7 +28,7 @@ tags:
 `lora-openaudit-table-v1` is a lightweight (`74,393,144` bytes, ~71 MB) MLX `rsLoRA` specialist adapter for `Gemma-4-26B-A4B-it-4bit` dedicated to **Track 11 (`table_footnote_binding`)**: binding bottom table notes and footnote markers (`*`, `†`, `‡`, `§`, `a`, `b`, `1`, LaTeX `\tablenotes` / `$^\dagger$`, HTML `<tfoot>` / `<sup>`) strictly to their exact marked cells in Markdown, LaTeX, and HTML scientific tables.
 
 - **No Verdict Authority**: This adapter emits pure, verbatim structured JSON bindings (`{"task_type":"table_footnote_binding","footnote_bindings":[...]}`) with **zero `verdict` fields** and zero subjective or normative judgments.
-- **Zero False-Positive Protection for Benign Protocols**: By accurately binding disclosed mathematical protocol modifiers (multi-run `avg@R`, mITT/per-protocol evaluable denominators, population SD `ddof=0` / SEM / Likert item-granularity, and CFA correlated residual errors) while rejecting pure significance markers (`*p < 0.05`, Bonferroni), it enables the downstream 50-digit symbolic kernel [`truthlens-openaudit`](https://github.com/sinoziqi/truthlens-openaudit) to eliminate conventional script false positives (`30.00%` $\rightarrow$ `0.00%` FPR).
+- **Zero False-Positive Protection for Benign Protocols**: By accurately binding disclosed mathematical protocol modifiers (multi-run `avg@R`, mITT/per-protocol evaluable denominators, population SD `ddof=0` / SEM / Likert item-granularity, and CFA correlated residual errors) while rejecting pure significance markers (`*p < 0.05`, Bonferroni), it enables the downstream 50-digit symbolic kernel [`truthlens-openaudit`](https://github.com/Ziqi/truthlens-openaudit) to eliminate conventional script false positives (`30.00%` $\rightarrow$ `0.00%` FPR).
 
 ---
 
@@ -45,7 +45,7 @@ tags:
 | **Target Modules** | All 30 dense transformer layers (`205` LoRA linear modules / `410` tensors: `self_attn.{q,k,v,o}_proj`, `mlp.{gate,up,down}_proj`) |
 | **Trainable Parameters** | `18.586M / 25,233.053M` (`0.074%`) |
 | **Training Convergence** | `244` micro-batch iterations (`grad_accum = 4`, `lr = 2.0e-5`, `max_seq_length = 2304`, `mask_prompt = true`); `val_loss: 1.625 -> 0.012` (final `0.013`) |
-| **Companion Specialist** | Pairs with [`lora-openaudit-slot-v6`](./HF_MODEL_CARD_SLOT_V6.md) via `openaudit-local` Bridge `v1.5.3` |
+| **Companion Specialist** | Pairs with [`lora-openaudit-slot-v6`](https://huggingface.co/sinoziqi/lora-openaudit-slot-v6) via `openaudit-local` Bridge `v1.5.3` |
 
 ---
 

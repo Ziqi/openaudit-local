@@ -1,0 +1,51 @@
+{
+  "adapter_path": "lora-openaudit-slot-v6",
+  "batch_size": 1,
+  "clear_cache_threshold": 0,
+  "config": null,
+  "data": "openaudit-sft-sealed-v6",
+  "fine_tune_type": "lora",
+  "grad_accumulation_steps": 4,
+  "grad_checkpoint": true,
+  "iters": 224,
+  "learning_rate": 2e-05,
+  "lora_parameters": {
+    "rank": 16,
+    "dropout": 0.0,
+    "scale": 8.0,
+    "keys": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ]
+  },
+  "lr_schedule": null,
+  "mask_prompt": true,
+  "max_seq_length": 2304,
+  "model": "mlx-community/gemma-4-26b-a4b-it-4bit",
+  "num_layers": -1,
+  "optimizer": "adamw",
+  "optimizer_config": {
+    "adam": {},
+    "adamw": {},
+    "muon": {},
+    "sgd": {},
+    "adafactor": {}
+  },
+  "project_name": null,
+  "report_to": null,
+  "resume_adapter_file": null,
+  "save_every": 32,
+  "seed": 2026121407,
+  "steps_per_eval": 32,
+  "steps_per_report": 16,
+  "test": false,
+  "test_batches": 500,
+  "train": true,
+  "trust_remote_code": false,
+  "val_batches": -1
+}

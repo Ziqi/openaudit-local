@@ -1,0 +1,9 @@
+{
+  "public_repro_items": 30,
+  "balanced_clean_exempt": 15,
+  "balanced_discrepant": 15,
+  "shared_10grams_with_starexam_120_vault": 0,
+  "max_10gram_jaccard_with_starexam_120_vault": 0.0,
+  "all_30_symbolic_verdicts_verified": true,
+  "public_repro_30_sha256": "9edb25c2796c401b70f1e5018c86a23b74400b7d5a2fc7fac7559e8ffc149404"
+}

@@ -4,6 +4,8 @@ SPDX-License-Identifier: MIT
 -->
 # `openaudit-local` (`v0.5.1`) — Air-Gapped CLI Companion to `truthlens-openaudit`
 
+> **English** | **[简体中文](README.zh-CN.md)**
+
 Standalone, air-gapped CLI companion to [`truthlens-openaudit`](https://github.com/Ziqi/truthlens-openaudit) (`v0.5.0`, pure Python `>= 3.10` standard library, `dependencies = []`).
 
 ## Design Contract

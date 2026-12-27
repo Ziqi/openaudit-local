@@ -6,13 +6,17 @@ SPDX-License-Identifier: MIT
 
 > **English** | **[简体中文](README.zh-CN.md)**
 
-Standalone, air-gapped CLI companion to [`truthlens-openaudit`](https://github.com/Ziqi/truthlens-openaudit) (`v0.5.0`, pure Python `>= 3.10` standard library, `dependencies = []`).
+Standalone, air-gapped CLI companion to [`truthlens-openaudit`](https://github.com/Ziqi/truthlens-openaudit) (`v0.6.0`, pure Python `>= 3.10` standard library, `dependencies = []`).
 
 ## Design Contract
 
 1. **Structured Slot Extraction (`0%` Model Verdict Authority):** Optional Apple Silicon **`2 × 71 MB` MLX LoRA** adapters ([`sinoziqi/lora-openaudit-slot-v6`](https://huggingface.co/sinoziqi/lora-openaudit-slot-v6) for Core 10 statistical/table slot extraction and [`sinoziqi/lora-openaudit-table-v1`](https://huggingface.co/sinoziqi/lora-openaudit-table-v1) for Track 11 cross-row footnote binding over `mlx-community/gemma-4-26b-a4b-it-4bit`) perform structured JSON extraction only. Any model-emitted `verdict` field is stripped, and extracted inequality operators or footnote modifiers must match verbatim source spans before evaluation.
 2. **50-Digit Closed-Interval Verification (`100%` Symbolic Arithmetic):** All granularity, dual-rounding (`ROUND_HALF_UP` and `ROUND_HALF_EVEN`), dual-denominator (`N-1` and `N`), multi-run `avg@R`, and `SEM` closed-interval checks are computed deterministically by `truthlens-openaudit` at 50-digit decimal precision. Reports arithmetic and structural inconsistencies only.
 3. **Offline Terminal CLI:** Ships zero web servers, zero browser upload surfaces, and zero external API calls. On hosts without Apple Silicon MLX weights, `openaudit-local` runs pure-stdlib deterministic verification directly.
+
+## Pre-Submission Agent Skill (`Claude Code` / `Cursor` / `Codex`)
+
+- [`skills/openaudit-preflight/SKILL.md`](./skills/openaudit-preflight/SKILL.md): `<110`-line bilingual Pre-Submission Manuscript Seatbelt skill enforcing the Fail-Closed **Dual-Track Privacy Gate** (`Track A`: all unpublished manuscripts including PII-de-identified drafts stay 100% offline via `observatory_v4.html` or local CLI; `Track B`: published OA papers, public preprints, or user-authorized cloud inputs run 1-prompt deterministic checks via `openaudit preflight` and companion `openaudit-mcp` verifiers).
 
 ## Quickstart
 
